@@ -1,4 +1,3 @@
-Welcome to the sirat wiki!
 <!DOCTYPE html>
 <html lang="id">
 <head>
