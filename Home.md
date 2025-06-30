@@ -45,13 +45,6 @@
     </form>
   </section>
 
-  <section id="galeri">
-    <h2>Galeri Foto</h2>
-    <div class="gallery">
-      <img src="foto1.jpg" alt="Gunung Rinjani" />
-      <img src="foto2.jpg" alt="Trip Dieng" />
-      <img src="foto3.jpg" alt="Pantai Gili" />
-    </div>
   </section>
 
   <section id="artikel">
